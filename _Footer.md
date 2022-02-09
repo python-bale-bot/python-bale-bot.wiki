@@ -1,5 +1,3 @@
-
 ***
 
-# Create By Kian Ahmadian
-> [Code](https://github.com/kianahmadian/bale-bot/)
+> Create By Kian Ahmadian
