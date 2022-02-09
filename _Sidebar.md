@@ -7,8 +7,18 @@
 
 ## Document 
 
-* [bale_api.Update](https://github.com/kianahmadian/bale-bot/wiki/Doc#bale_apiupdate)
+### [bale_api.Update](https://github.com/kianahmadian/bale-bot/wiki/Doc#bale_apiupdate)
 
-* [bale_api.Msg](https://github.com/kianahmadian/bale-bot/wiki/Doc#bale_apimsg)
+* [send_message](https://github.com/kianahmadian/bale-bot/wiki/Doc#send_message--dict)
 
-* [bale_api.User](https://github.com/kianahmadian/bale-bot/wiki/Doc#bale_apiusers)
+### [bale_api.Msg](https://github.com/kianahmadian/bale-bot/wiki/Doc#bale_apimsg)
+
+* [delete_message](https://github.com/kianahmadian/bale-bot/wiki/Doc#delete_message--dict)
+* [reply_message](https://github.com/kianahmadian/bale-bot/wiki/Doc#reply_message--dict)
+* [get_chat_info](https://github.com/kianahmadian/bale-bot/wiki/Doc#get_chat_info--dict)
+
+### [bale_api.User](https://github.com/kianahmadian/bale-bot/wiki/Doc#bale_apiusers)
+
+* 
+*
+*
