@@ -1,4 +1,4 @@
-## Hi, WELCOME TO `bale-bot` WIKI
+# Hi, WELCOME TO `bale-bot` WIKI
 
 
 ## Info ℹ
