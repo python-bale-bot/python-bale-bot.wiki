@@ -9,15 +9,15 @@
 
 ### [bale_api.Update](https://github.com/kianahmadian/bale-bot/wiki/Doc#bale_apiupdate)
 
-* [send_message](https://github.com/kianahmadian/bale-bot/wiki/Doc#send_message--dict)
+* [send_message()](https://github.com/kianahmadian/bale-bot/wiki/Doc#send_message--dict)
 
 ### [bale_api.Msg](https://github.com/kianahmadian/bale-bot/wiki/Doc#bale_apimsg)
 
-* [delete_message](https://github.com/kianahmadian/bale-bot/wiki/Doc#delete_message--dict)
-* [reply_message](https://github.com/kianahmadian/bale-bot/wiki/Doc#reply_message--dict)
-* [get_chat_info](https://github.com/kianahmadian/bale-bot/wiki/Doc#get_chat_info--dict)
+* [delete_message()](https://github.com/kianahmadian/bale-bot/wiki/Doc#delete_message--dict)
+* [reply_message()](https://github.com/kianahmadian/bale-bot/wiki/Doc#reply_message--dict)
+* [get_chat_info()](https://github.com/kianahmadian/bale-bot/wiki/Doc#get_chat_info--dict)
 
 ### [bale_api.User](https://github.com/kianahmadian/bale-bot/wiki/Doc#bale_apiusers)
 
-* [is_bot_admin](https://github.com/kianahmadian/bale-bot/wiki/Doc/_edit#is_bot_admin--bool) 
-* [send_message_to_user](https://github.com/kianahmadian/bale-bot/wiki/Doc/_edit#send_message_to_user--dict)
+* [is_bot_admin()](https://github.com/kianahmadian/bale-bot/wiki/Doc/_edit#is_bot_admin--bool) 
+* [send_message_to_user()](https://github.com/kianahmadian/bale-bot/wiki/Doc/_edit#send_message_to_user--dict)
