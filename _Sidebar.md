@@ -19,6 +19,5 @@
 
 ### [bale_api.User](https://github.com/kianahmadian/bale-bot/wiki/Doc#bale_apiusers)
 
-* 
-*
-*
+* [is_bot_admin](https://github.com/kianahmadian/bale-bot/wiki/Doc/_edit#is_bot_admin--bool) 
+* [send_message_to_user](https://github.com/kianahmadian/bale-bot/wiki/Doc/_edit#send_message_to_user--dict)
