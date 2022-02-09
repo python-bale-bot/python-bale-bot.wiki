@@ -1,5 +1,5 @@
 ## Read-This
-[[Introduction to the LIBRARY|home]]
+## [[Introduction to the LIBRARY|home]]
 
 ## Get Started
 * [Example Code](https://github.com/kianahmadian/bale-bot/wiki/Get-Started)
