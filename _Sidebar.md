@@ -7,8 +7,8 @@
 
 ## Document 
 
-* [bale_api.Update]()
+* [bale_api.Update](https://github.com/kianahmadian/bale-bot/wiki/Doc#bale_apiupdate)
 
-* [bale_api.Msg]()
+* [bale_api.Msg](https://github.com/kianahmadian/bale-bot/wiki/Doc#bale_apimsg)
 
-* [bale_api.User]()
+* [bale_api.User](https://github.com/kianahmadian/bale-bot/wiki/Doc#bale_apiusers)
