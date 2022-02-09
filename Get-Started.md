@@ -2,7 +2,7 @@
 
 > **👇برای استفاده از کتابخانه میتوانید به روش زیر عمل کنید**
 
-```
+```py
 from bale_api import Update
 from requests import post, get
 from time import sleep
