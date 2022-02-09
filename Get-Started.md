@@ -21,4 +21,4 @@ while True:
             sleep(5.0)
 ```
 
-## Document
+## [Document](https://github.com/kianahmadian/bale-bot/wiki/Doc/)
