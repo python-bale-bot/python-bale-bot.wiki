@@ -1,5 +1,5 @@
 # Hi, WELCOME TO `bale-bot` WIKI
-
+# سلام، به کتابخانه `bale-bot` خوش آمدید
 
 ## Info ℹ
 
