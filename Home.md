@@ -8,8 +8,10 @@
 ***
 
 ## Social Media 📚
-
+<div align='center'>
 **[برنامه نویسان بله](https://devbale.ir/) 💻**
 
-**[دیسکورد](https://discord.com/users/684748470799958033)**
 
+<a href="https://discord.com/users/684748470799958033">دیسکورد</a> 
+**[دیسکورد](https://discord.com/users/684748470799958033)**
+<\div>
