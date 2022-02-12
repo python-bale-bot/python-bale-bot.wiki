@@ -7,13 +7,9 @@
 
 ## Document 
 
-<div align='center'>
-
 ### [bale_api.Update](https://github.com/kianahmadian/bale-bot/wiki/Doc#bale_apiupdate)
 
 * [send_message()](https://github.com/kianahmadian/bale-bot/wiki/Doc#send_message--dict)
-
-</div>
 
 ### [bale_api.Msg](https://github.com/kianahmadian/bale-bot/wiki/Doc#bale_apimsg)
 
