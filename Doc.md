@@ -19,7 +19,7 @@
 * chat_id : int
 * text : str
 * reply_markup : dict
-* reply_to_message_id : int
+* reply_to_message_id : str
 * token : str (optional)
 
 ## bale_api.Msg
@@ -45,7 +45,7 @@
 برای ریپلای کردن بر روی آن پیام به کار میرود
 * text : str
 * reply_markup : dict
-* reply_to_message_id : int
+* reply_to_message_id : str
 
 ### get_chat_info : dict
 برای دریافت اطلاعات چت استفاده می شود
@@ -73,5 +73,5 @@ return_msg_to_user : bool
 
 * text : str
 * reply_markup : dict
-* reply_to_message_id : int
+* reply_to_message_id : str
 
