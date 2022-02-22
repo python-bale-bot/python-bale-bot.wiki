@@ -53,8 +53,8 @@
 ## bale_api.Users
   Attributes | Methods
   --- | ---
-  update : Update | [is_bot_admin](https://github.com/kianahmadian/bale-bot/wiki/Doc/Doc#is_bot_admin--bool)
-  first_name : str | [send_message_to_user](https://github.com/kianahmadian/bale-bot/wiki/Doc/Doc#send_message_to_user--dict)
+  update : Update | [is_bot_admin](https://github.com/kianahmadian/bale-bot/wiki/Doc#is_bot_admin--bool)
+  first_name : str | [send_message_to_user](https://github.com/kianahmadian/bale-bot/wiki/Doc#send_message_to_user--dict)
   last_name : str |
   username : str | 
   id : User |
