@@ -5,7 +5,7 @@
 
   Attributes | Methods
   --- | ---
-  token : str| [send_message](https://github.com/kianahmadian/bale-bot/wiki/_new#send_message--dict)
+  token : str| [send_message](https://github.com/kianahmadian/bale-bot/wiki/Doc#send_message--dict)
   base_url : str | 
   bot : User | 
   json : dict | 
@@ -25,9 +25,9 @@
 ## bale_api.Msg
   Attributes | Methods
   --- | ---
-  update : Update| [reply_message](https://github.com/kianahmadian/bale-bot/wiki/_new#reply_message--dict)
-  text : str | [delete_message](https://github.com/kianahmadian/bale-bot/wiki/_new#delete_message--dict)
-  message_id : int | [get_chat_info](https://github.com/kianahmadian/bale-bot/wiki/_new#get_chat_info--dict)
+  update : Update| [reply_message](https://github.com/kianahmadian/bale-bot/wiki/Doc#reply_message--dict)
+  text : str | [delete_message](https://github.com/kianahmadian/bale-bot/wiki/Doc#delete_message--dict)
+  message_id : int | [get_chat_info](https://github.com/kianahmadian/bale-bot/wiki/Doc#get_chat_info--dict)
   json : get json data | 
   author : User |
   chat_type : str |
@@ -53,8 +53,8 @@
 ## bale_api.Users
   Attributes | Methods
   --- | ---
-  update : Update | [is_bot_admin](https://github.com/kianahmadian/bale-bot/wiki/Doc/_edit#is_bot_admin--bool)
-  first_name : str | [send_message_to_user](https://github.com/kianahmadian/bale-bot/wiki/Doc/_edit#send_message_to_user--dict)
+  update : Update | [is_bot_admin](https://github.com/kianahmadian/bale-bot/wiki/Doc/Doc#is_bot_admin--bool)
+  first_name : str | [send_message_to_user](https://github.com/kianahmadian/bale-bot/wiki/Doc/Doc#send_message_to_user--dict)
   last_name : str |
   username : str | 
   id : User |
