@@ -9,9 +9,9 @@
 
 ### [bale_api.Bot](https://github.com/kianahmadian/bale-bot/wiki/Doc#bale_apibot)
 
-* [delete_webhook](https://github.com/kianahmadian/bale-bot/wiki/Doc#delete_webhook--dict)
+* [delete_webhook()](https://github.com/kianahmadian/bale-bot/wiki/Doc#delete_webhook--dict)
 
-* [get_updates](https://github.com/kianahmadian/bale-bot/wiki/Doc#get_updates--listapi_baleupdate)
+* [get_updates()](https://github.com/kianahmadian/bale-bot/wiki/Doc#get_updates--listapi_baleupdate)
 
 ### [bale_api.Update](https://github.com/kianahmadian/bale-bot/wiki/Doc#bale_apiupdate)
 
