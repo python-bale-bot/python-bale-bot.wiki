@@ -1,11 +1,30 @@
 # Document
 
+## bale_api.Bot
+* base_url
+* base_file_url
+* token
+* prefix
+
+Attributes | Methods
+  --- | ---
+  token : str| [delete_webhook](https://github.com/kianahmadian/bale-bot/wiki/Doc#send_message--dict)
+  base_url : str | [get_updates]()
+  base_file_url : str | [check_bot]()
+
+### delete_webhook : dict
+param: (timeout : tuple, int)
+
+### get_updates : List[[api_bale.Update](https://github.com/kianahmadian/bale-bot/wiki/Doc#bale_apiupdate)]
+
+param: (timeout, offset : int, limit : int)
 
 ## bale_api.Update
 
+
   Attributes | Methods
   --- | ---
-  token : str| [send_message](https://github.com/kianahmadian/bale-bot/wiki/Doc#send_message--dict)
+  token : str | [send_message](https://github.com/kianahmadian/bale-bot/wiki/Doc#send_message--dict)
   base_url : str | 
   bot : User | 
   json : dict | 
@@ -35,7 +54,16 @@
   date : jdatetime | 
   date_code : int | 
   data (Optional for inline Button) : str | 
-
+  caption : str |
+  forward_from : User |
+  contact : [api_bale.ContactMessage]() |
+  edit_date : datetime |
+  audio : [api_bale.Audio]() |
+  document : [api_bale.Document]() |
+  photo : [api_bale.Photo]() |
+  voice : [api_bale.Voice]() | 
+  location : [api_bale.Location] | 
+  invoice : [api_bale.Invoice]()
 ***
 
 ### delete_message : dict
