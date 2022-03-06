@@ -13,14 +13,14 @@ Attributes | Methods
   base_file_url : str | [check_bot]()
 
 ### delete_webhook : dict
-param: (timeout : tuple, int)
+* timeout : tuple, int
 
 ### get_updates : List[[api_bale.Update](https://github.com/kianahmadian/bale-bot/wiki/Doc#bale_apiupdate)]
-
-param: (timeout, offset : int, limit : int)
+* timeout : tuple, int
+* offest : int
+* limit : int
 
 ## bale_api.Update
-
 
   Attributes | Methods
   --- | ---
