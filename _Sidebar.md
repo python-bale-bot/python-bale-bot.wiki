@@ -7,23 +7,23 @@
 
 ## Document 
 
-### [bale_api.Bot](https://github.com/kianahmadian/python-bale-bot/wiki/Doc#bale_apibot)
+### [bale.Bot](https://github.com/kianahmadian/python-bale-bot/wiki/Doc#balebot)
 
 * [delete_webhook()](https://github.com/kianahmadian/python-bale-bot/wiki/Doc#delete_webhook--dict)
 
 * [get_updates()](https://github.com/kianahmadian/python-bale-bot/wiki/Doc#get_updates--listapi_baleupdate)
 
-### [bale_api.Update](https://github.com/kianahmadian/python-bale-bot/wiki/Doc#bale_apiupdate)
+### [bale.Update](https://github.com/kianahmadian/python-bale-bot/wiki/Doc#baleupdate)
 
 * [send_message()](https://github.com/kianahmadian/python-bale-bot/wiki/Doc#send_message--dict)
 
-### [bale_api.Msg](https://github.com/kianahmadian/python-bale-bot/wiki/Doc#bale_apimsg)
+### [bale.Msg](https://github.com/kianahmadian/python-bale-bot/wiki/Doc#balemsg)
 
 * [delete_message()](https://github.com/kianahmadian/python-bale-bot/wiki/Doc#delete_message--dict)
 * [reply_message()](https://github.com/kianahmadian/python-bale-bot/wiki/Doc#reply_message--dict)
 * [get_chat_info()](https://github.com/kianahmadian/python-bale-bot/wiki/Doc#get_chat_info--dict)
 
-### [bale_api.User](https://github.com/kianahmadian/python-bale-bot/wiki/Doc#bale_apiusers)
+### [bale.User](https://github.com/kianahmadian/python-bale-bot/wiki/Doc#baleusers)
 
 * [is_bot_admin()](https://github.com/kianahmadian/python-bale-bot/wiki/Doc/#is_bot_admin--bool) 
 * [send_message_to_user()](https://github.com/kianahmadian/python-bale-bot/wiki/Doc/#send_message_to_user--dict)
