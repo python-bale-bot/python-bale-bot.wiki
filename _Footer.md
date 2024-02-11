@@ -1,0 +1,1 @@
+**`python-bale-bot` © Copyright 2020-Present — Kian Ahmadian**
